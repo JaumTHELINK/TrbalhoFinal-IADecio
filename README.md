@@ -12,10 +12,10 @@
 
 | Nome | GitHub |
 |---|---|
-| João Victor | [@JaumTHELINK](https://github.com/JaumTHELINK) |
-| Igor Holanda | — |
-| Kaike Ferreira | — |
-| Pedro Victor | — |
+| João Victor do Nascimento|  |2023010585
+| Igor Holanda | — | 2023010176
+| Kaike Ferreira | — | 2023010538
+| Pedro Victor | — | 2023010115
 
 ---
 
@@ -144,7 +144,7 @@ Conforme exigido pelo enunciado (Seção 9 — Política de Uso de IA Generativa
 
 | Ferramenta | Etapa | Finalidade |
 |---|---|---|
-| Claude (Anthropic) | 1, 2, 3, 4, 5 | Auxílio na estruturação e depuração do código Python/PyTorch |
+| Gemini (Google) | 1, 2, 3, 4, 5 | Auxílio na estruturação e depuração do código Python/PyTorch |
 | Claude (Anthropic) | Relatório | Revisão gramatical do texto redigido pela equipe |
 
 **Declaramos que:**
